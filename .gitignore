@@ -11,3 +11,6 @@ __pycache__/
 /figures/
 *.npz
 *.tmp
+
+# Optional local measurements
+/data/
