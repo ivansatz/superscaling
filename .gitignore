@@ -1,0 +1,13 @@
+# Python environments and generated objects
+.venv/
+__pycache__/
+*.py[cod]
+*.so
+*.o
+.DS_Store
+
+# Local experiment products and checkpoints
+/results/
+/figures/
+*.npz
+*.tmp
